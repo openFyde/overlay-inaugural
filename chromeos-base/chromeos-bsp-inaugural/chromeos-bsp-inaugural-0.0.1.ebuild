@@ -18,6 +18,7 @@ RDEPEND="
   chromeos-base/device-appid
   net-wireless/brcm_bt_patchrom
   chromeos-base/inaugural-firmware
+  media-libs/librknnrt
   "
 
 DEPEND="${RDEPEND}"
